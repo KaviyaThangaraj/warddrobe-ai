@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+data/chroma_db/
+data/uploads/
+data/photo/
+data/user_profile.json
+.idea/
+.claude/

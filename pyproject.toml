@@ -1,0 +1,10 @@
+[project]
+name = "wardrobe-ai"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+py-modules = ["user_profile", "models", "api"]
+
+[tool.setuptools.packages.find]
+where = ["."]
