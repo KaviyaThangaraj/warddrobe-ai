@@ -1,0 +1,10 @@
+load_dotenv
+google-genai
+langchain
+langchain-core
+langchain-community
+jq
+unstructured[all-docs]
+langchain-text-splitters
+chromadb
+mcp

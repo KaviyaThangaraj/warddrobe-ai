@@ -1,0 +1,21 @@
+[project]
+name = "wardobe-ai"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.10.13,<3.13"
+dependencies = [
+    "chromadb>=1.5.5",
+    "google-genai>=1.67.0",
+    "jq>=1.11.0",
+    "langchain>=1.2.12",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.19",
+    "langchain-text-splitters>=1.1.1",
+    "load-dotenv>=0.1.0",
+    "mcp>=1.26.0",
+    "unstructured[all-docs]>=0.18.32",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple/"
+default = true
